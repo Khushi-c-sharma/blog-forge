@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-groq
+langchain-tavily
+pydantic
+python-dotenv
+fal-client
+requests
+streamlit
+pandas
